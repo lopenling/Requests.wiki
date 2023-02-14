@@ -16,17 +16,25 @@ The specific requirements for such an end-to-end translation ecosystem fall unde
 
 At the moment, the required capabilities for managing a project are spread across three different systems:
 
-- [Github](https://github.com)
 - [Transifex](https://transifex.com)
+- [Github](https://github.com)
+- [Botok](https://github.com/OpenPecha/Botok)
+- [Pecha.Jobs](https://pecha.jobs)
 - [Padma.io](https://padma.io)
+
+**Transifex** is used for most things falling under the `Translation` phase. The interaction between translators, editors, and scholars takes mostly place on Transifex.
 
 **Github** is used for managing various backend processes which are not possible to handle in Transifex.
 
-**Transifex** is used for everything else, and for example the day-to-day UX lives entirely on Transifex.
+**Botok** is used for segmenting.
+
+**Pecha.Jobs** is used for the `Preparation` phase.
 
 **Padma.io** is used for glossary lookups.
 
-Everything else
+Everything else is done in an ad-hoc manner as per dictated by the needs of the project.
 
+### The Immediate Challenges
 
+In addition to having the workflow far from being in a single place, there are some very important limitations in Transifex, which should be addressed in the initial build of our own system.
 
