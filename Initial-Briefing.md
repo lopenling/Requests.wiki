@@ -14,7 +14,7 @@ The specific requirements for such an end-to-end translation ecosystem fall unde
 
 ### The Current Status
 
-At the moment, the required capabilities for managing a project are spread across three different systems:
+At the moment, the required capabilities for managing a project are spread across several different systems:
 
 - [Transifex](https://transifex.com)
 - [Github](https://github.com)
@@ -24,15 +24,15 @@ At the moment, the required capabilities for managing a project are spread acros
 
 **Transifex** is used for most things falling under the `Translation` phase. The interaction between translators, editors, and scholars takes mostly place on Transifex.
 
-**Github** is used for managing various backend processes which are not possible to handle in Transifex.
+**Github** is used for managing various backend processes which are not possible to handle in Transifex. For example, the `Publish` sub-phase is entirely handled on Github.
 
-**Botok** is used for segmenting.
+**Botok** is used for the `Segment` sub-phase.
 
 **Pecha.Jobs** is used for the `Preparation` phase.
 
 **Padma.io** is used for glossary lookups.
 
-Everything else is done in an ad-hoc manner as per dictated by the needs of the project.
+Everything else is done in an ad-hoc manner as per dictated by the needs of the project and the resourcefulness of the project participants.
 
 ### The Immediate Challenges
 
