@@ -21,16 +21,19 @@ At the moment, the required capabilities for managing a project are spread acros
 - [Botok](https://github.com/OpenPecha/Botok)
 - [Pecha.Jobs](https://pecha.jobs)
 - [Padma.io](https://padma.io)
+- [BuddhistCAT](https://buddhistcat.github.io/Docs/)
 
 **Transifex** is used for most things falling under the `Translation` phase. The interaction between translators, editors, and scholars takes mostly place on Transifex.
 
-**Github** is used for managing various backend processes which are not possible to handle in Transifex. For example, the `Publish` sub-phase is entirely handled on Github.
+**Github** is used for managing various backend processes that are not possible to handle in Transifex. For example, the `Publish` sub-phase is entirely handled on Github.
 
 **Botok** is used for the `Segment` sub-phase.
 
 **Pecha.Jobs** is used for the `Preparation` phase.
 
 **Padma.io** is used for glossary lookups.
+
+**BuddhistCAT** is the way in which the things are tied together somewhat, including a browser extension that improves the experience in Transifex.
 
 Everything else is done in an ad-hoc manner as per dictated by the needs of the project and the resourcefulness of the project participants.
 
