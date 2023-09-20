@@ -8,7 +8,11 @@ TBA
 
 ## 2. Contributors
 
-TBA
+- [@mikkokotila](https://github.com/mikkokotila)
+- [@mcsneaky](https://github.com/mcsneaky)
+- [@sidrun](https://github.com/sidrun)
+- [@lobsam](https://github.com/lobsam)
+
 ## 3. Resource Allocation
 
 ### 3.1. Definitions
